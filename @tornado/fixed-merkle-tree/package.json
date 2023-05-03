@@ -1,6 +1,6 @@
 {
   "name": "@tornado/fixed-merkle-tree",
-  "version": "0.6.1-p1",
+  "version": "0.6.1-p2",
   "description": "Fixed depth merkle tree implementation with sequential inserts",
   "repository": {
     "type": "git",
