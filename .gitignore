@@ -1,0 +1,17 @@
+# NOT using zero installs
+
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Environment
+
+.env
+
+# node modules
+
+node_modules

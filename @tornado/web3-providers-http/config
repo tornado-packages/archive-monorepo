@@ -1,0 +1,22 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "origin"]
+	url = https://development.tornadocash.community/thcydra/websnark.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "master"]
+	remote = origin
+	merge = refs/heads/master
+[remote "upstream"]
+	url = https://development.tornadocash.community/tornadocash/websnark.git
+	fetch = +refs/heads/*:refs/remotes/upstream/*
+[user]
+	name = T-Hax
+	email = 
+	signingkey = ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCbAm7dxb+zgkTVlaWmPEUf/KTDegVML/uTNhmHptaUiye7jYRRclACMR6wbnbXvfIc+sFQvz6dPI6zI/raAj0ZVteJOkUpPcSx42+fUO6zoC7FKy+5TGO4CVfmn8ujdsPTeWNSjKJ9Zp3dryi93LDX+9dSVVuCD/cUA0gMi2mVBGAmFD5p00Dd1EvuLINK4uXuWN6F7VB9NhvgLyuuAfNhEDkmI8DKr5y2VCCrxGtEGgWaNjgTJ1BmspB85DLL2W55tE12uShwSY9NL3qCRJdn/ZfN20s8h/YIzyPdgtV2Kh930mNj90/AwLQOS5QG31wH2bMe8nWmB3+zLdPSI5bofrJsRHimWRBuf4WHmm10hoMI7AlM1vOy2xbqmnLriC18SWmSGtjQ65Z0hd5Vp4wMOCAtGZHBh+Mz3UH6/gffL2tQAMQ3WOMLNZy7Gknf+icSHwJH+yFTk3fht+4dYXOuWK1KqWZzzCws0iI3VKwncB4weU1ZK41vmUzRRWqqp5OY4ycJR+0XOOOnyafZd/Sza2paBNvh9M1uejoQH2rA1tuHnHSPheaDGeHdYWkf9NzFhgGXVX+5W0+B1yERGpTy6wnSFH4+rtnqaqb0kACMqhb6bnKT6+XtX3JRhbXmsBC+SYgiB18Q1ZLGJUA2K/hT2oYtKqqZGWzupLtGPkDjEQ== thcydra
+[commit]
+	gpgsign = true
+[gpg]
+	format = ssh
