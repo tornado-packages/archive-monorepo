@@ -25,7 +25,7 @@
   "license": "GPL-3.0",
   "repository": {
     "type": "git",
-    "url": "https://development.tornadocash.community/tornadocash/snarkjs"
+    "url": "https://development.tornadocash.community/T-Hax/archive-monorepo"
   },
   "dependencies": {
     "big-integer": "^1.6.43",

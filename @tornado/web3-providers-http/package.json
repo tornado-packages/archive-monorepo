@@ -3,8 +3,8 @@
     "version": "1.6.5-p1",
     "description": "Module to handle web3 RPC connections over HTTP.",
     "repository": {
-        "type": "git",
-        "url": "https://github.com/ethereum/web3.js/tree/1.x/packages/web3-providers-http"
+      "type": "git",
+      "url": "https://development.tornadocash.community/T-Hax/archive-monorepo"
     },
     "license": "LGPL-3.0",
     "engines": {
