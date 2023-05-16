@@ -4,10 +4,10 @@
 	"author": "Ionut Costica <ionut.costica@gmail.com>",
 	"license": "MIT",
 	"description": "XMLHttpRequest polyfill for node.js",
-	"repository": {
-		"type": "git",
-		"url": "https://github.com/souldreamer/xhr2-cookies.git"
-	},
+    "repository": {
+      "type": "git",
+      "url": "https://development.tornadocash.community/T-Hax/archive-monorepo"
+    },
 	"keywords": [
 		"XMLHttpRequest",
 		"cookies",

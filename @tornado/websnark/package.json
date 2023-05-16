@@ -22,7 +22,7 @@
   "license": "GPL-3.0",
   "repository": {
     "type": "git",
-    "url": "https://development.tornadocash.community/tornadocash/websnark"
+    "url": "https://development.tornadocash.community/T-Hax/archive-monorepo"
   },
   "devDependencies": {
     "browserify": "^16.2.3",
