@@ -17,9 +17,10 @@
     "circom",
     "zksnark"
   ],
+  "homepage": "https://git.tornado.ws/tornado-packages/circomlib",
   "repository": {
     "type": "git",
-    "url": "https://development.tornadocash.community/T-Hax/archive-monorepo"
+    "url": "https://git.tornado.ws/tornado-packages/archive-monorepo"
   },
   "author": "0Kims",
   "license": "GPL-3.0",

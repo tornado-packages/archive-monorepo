@@ -20,9 +20,10 @@
   ],
   "author": "Jordi Baylina",
   "license": "GPL-3.0",
+  "homepage": "https://git.tornado.ws/tornado-packages/websnark",
   "repository": {
     "type": "git",
-    "url": "https://development.tornadocash.community/T-Hax/archive-monorepo"
+    "url": "https://git.tornado.ws/tornado-packages/archive-monorepo"
   },
   "devDependencies": {
     "browserify": "^16.2.3",

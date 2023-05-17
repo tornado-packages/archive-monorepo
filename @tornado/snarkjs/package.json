@@ -23,9 +23,10 @@
   ],
   "author": "Jordi Baylina",
   "license": "GPL-3.0",
+  "homepage": "https://git.tornado.ws/tornado-packages/snarkjs",
   "repository": {
     "type": "git",
-    "url": "https://development.tornadocash.community/T-Hax/archive-monorepo"
+    "url": "https://git.tornado.ws/tornado-packages/archive-monorepo"
   },
   "dependencies": {
     "big-integer": "^1.6.43",

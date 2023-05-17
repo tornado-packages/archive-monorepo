@@ -2,9 +2,10 @@
   "name": "@tornado/fixed-merkle-tree",
   "version": "0.7.3-p0",
   "description": "Fixed depth merkle tree implementation with sequential inserts",
+  "homepage": "https://git.tornado.ws/tornado-packages/archive-monorepo/src/branch/main/@tornado/fixed-merkle-tree",
   "repository": {
     "type": "git",
-    "url": "https://development.tornadocash.community/T-Hax/archive-monorepo"
+    "url": "https://git.tornado.ws/tornado-packages/archive-monorepo"
   },
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
